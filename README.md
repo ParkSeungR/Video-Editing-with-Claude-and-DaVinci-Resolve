@@ -1,0 +1,1 @@
+# Video-Editing-with-Claude-and-DaVinci-Resolve
